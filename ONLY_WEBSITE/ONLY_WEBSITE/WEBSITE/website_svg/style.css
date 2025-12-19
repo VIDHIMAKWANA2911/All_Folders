@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-sizing: border-box;
+
+}
+
+.nav{
+    background-color: aquamarine;
+    font-family: calibri;
+    padding-top: 15px;
+    padding-left: 15px;
+    padding-right: 15px;
+    width: 100vw;
+    height: 8vh;
+}
+.navdiv{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo a{
+    font-size: 30px;
+    font-weight: 600;
+    text-decoration: none;
+
+}
+
+li{
+    list-style: none;
+    display: inline-block;
+}
+    
+li a{
+   font-weight: bold;
+   margin-right: 28px;
+   text-decoration: none;
+
+
+}
+button{
+    background-color: black;
+    margin-left: 10px;
+    border-radius: 10px;
+    width: 90px;
+ 
+
+}
+    
+button a{
+    color: white;
+    font-weight: bold;
+    font-size: 10px;
+    text-decoration: none;
+}
+
+/* Section */
+
+
+.main-contect{
+    display: flex;
+    padding-top: 20px;
+  
+   
+}
+.hadding{
+    font-family:calibri;
+    font-weight: bold;
+    padding-left: 10px;
+    color: darkkhaki;
+    
+    
+}
+
+.para{
+     font-family:calibri;
+     padding-left: 10px;
+     color: cadetblue;
+
+}
+
+.img-div img{
+   height: 550px;
+   width: 550px;
+   border-radius: 50%;
+   padding-top: 15px;
+   padding-right: 10px;
+}
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    

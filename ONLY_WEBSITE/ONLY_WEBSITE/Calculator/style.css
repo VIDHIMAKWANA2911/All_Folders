@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+
+}
+
+body
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+}
+.main{
+    border: 1px solid rgb(123, 121, 121);
+    border-radius: 5px;
+    width: 200px;
+   
+}
+
+#Calculator{
+    margin: 15px;
+    width: 85%;
+    height: 35px;
+    border-radius: 10px;
+}
+
+.btn_cal{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+
+}
+
+.btn{
+    height: 45px;
+    width: 45px;
+    margin: 4px;
+    border-radius: 10px;
+    background-color: bisque;
+     cursor: pointer;
+
+}

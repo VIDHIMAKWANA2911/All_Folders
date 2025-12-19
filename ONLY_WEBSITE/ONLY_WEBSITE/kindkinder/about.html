@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KidKinder - About Us</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+   <!-- google fonts -->
+     <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Handlee&family=Nunito&display=swap"rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand&display=swap" rel="stylesheet">
+
+     <!-- fontawsome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+
+        .navbar {
+      padding: 5px 20px;
+    }
+    .navbar-brand {
+      font-size: 28px;
+      font-weight: bold;
+      color: #17A2B8;
+    }
+    .navbar-brand h1{
+        font-family:"Nunito", sans-serif ;
+        font-weight: 600;
+        padding-left: 50px;
+        font-size: 50px;
+    }
+    .navbar-nav .nav-link {
+      font-weight: 500;
+      margin: 0 10px;
+      color:#212529;
+      font-weight: 600;
+    }
+    .navbar-nav .nav-item:hover{
+      color: #003b4d;
+    }
+    .btn-join {
+      background-color: #22a6b3;
+      color: #fff;
+      border-radius: 25px;
+      padding: 8px 25px;
+      margin-right: 30px;
+    }
+    .btn-join:hover{
+        color: white;
+        background-color:#073b4c;
+    }
+    .hero {
+      background-color: #17A2B8;
+      color: #fff;
+      padding: 80px 0;
+    }
+    .hero h5 {
+      font-size: 25px;
+      font-weight: 500;
+      font-family:'Comic Neue', cursive ;
+    }
+    .hero h1 {
+      font-family: 'Comic Neue', cursive;
+      font-size: 65px;
+      margin-top:15px;
+    }
+    .hero p {
+      max-width: 600px;
+      font-size: 18px;
+      margin-top: 15px;
+      font-weight:200px;
+    }
+    .btn-2 {
+      background-color: #073b4c;
+      color: #fff;
+      border-radius: 30px;
+      padding: 15px 35px 15px 35px;
+    }
+    .btn-2:hover{
+        background-color:#00bcd4;
+        color: white;
+    }
+    .hero-img {
+      border-radius: 50% 50% 50% 0;
+    }
+    .hero-img img {
+      width: 620px;
+    }
+    .navbar-brand{
+        font-family:'Comic Sans MS', cursive, sans-serif;
+    }
+    .navbar-nav{
+        margin-right: 190px;
+    }
+    .navbar-nav .nav-link {
+  transition: color 0.3s ease;
+}
+.navbar-nav .nav-link:hover {
+  color: #0097a7;
+}
+.btn-primary {
+    background-color: #0097a7;
+    border: none;
+    border-radius: 30px;
+}
+.btn-primary:hover{
+    background-color: #007c7d;
+}
+    /* ===== Hero Section ===== */
+    .hero {
+      background-color: #019db1;
+      color: #fff;
+      text-align: center;
+      padding: 100px 30px;
+      height:370px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 0px;
+      font-family: 'Comic Sans MS', cursive;
+    }
+
+    .hero p {
+      margin-top:10px;
+    }
+    .hero .about{
+        margin-left: 420px;
+    }
+
+    /* ===== About Section ===== */
+    .about-section {
+      max-width: 1120px;
+      margin: 70px auto;
+      padding: 0 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about-left {
+      flex: 1 1 45%;
+    }
+
+
+    .about-left img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .about-right {
+      flex: 1 1 50%;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .section-title span {
+      color: #019db1;
+      text-transform: uppercase;
+      font-size: 18px;
+      letter-spacing: 1px;
+    }
+
+    .section-title .line {
+      width: 50px;
+      height: 2px;
+      background-color: #019db1;
+    }
+
+    .about-right h2 {
+      font-family: 'Comic Sans MS', cursive;
+      font-size: 32px;
+      color: #01465c;
+      margin-top: 0px;
+    }
+
+    .about-right p {
+      color: #555;
+      line-height: 1.5;
+    }
+
+    .mini-image-text {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .mini-image-text img {
+      width: 150px;
+      border-radius: 10px;
+    }
+
+    .mini-image-text ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .mini-image-text ul li {
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+    }
+
+    .mini-image-text ul li::before {
+      content: "✔️";
+      color: #019db1;
+      margin-right: 10px;
+    }
+
+    .btn-learn {
+      margin-top: 20px;
+      display: inline-block;
+      background-color: #019db1;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      .about-section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .mini-image-text {
+        justify-content: center;
+        flex-direction: column;
+      }
+
+      .mini-image-text ul {
+        text-align: left;
+      }
+    }
+
+
+
+
+
+
+
+
+
+      .feature-card {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: row; 
+  align-items: center;   
+  gap: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  width: 100%;    
+  position: relative; 
+}
+.feature-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0.1px;
+  background-color:#DDDDDD; 
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px; 
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-icon {
+  font-size: 40px;
+  color: #0ea5a9;
+  flex-shrink: 0;  
+  padding-bottom: 80px;       
+}
+
+.feature-content {
+  text-align: left;   
+  padding-left: 20px;
+}
+
+.feature-content h3 {
+  font-size:24px;
+  margin-bottom:16px;
+  color: #003366;
+  font-family:'Comic Sans MS', cursive, sans-serif; 
+}
+
+.feature-content p {
+  font-size: 16px;
+  color: #555;
+  margin: 0;
+  margin-bottom: 16px;
+}
+
+
+
+    /* Popup Form (Modal Style) */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.6);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+    }
+
+    .modal-content {
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 500px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      animation: scaleIn 0.3s ease-in-out;
+    }
+
+    @keyframes scaleIn {
+      0% { transform: scale(0.7); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+    }
+
+    .modal-header h2 {
+      font-size: 22px;
+      margin:20px;
+    }
+
+    .close-btn {
+      font-size: 24px;
+      cursor: pointer;
+      color: #333;
+    }
+
+    .form-control {
+      margin-bottom: 15px;
+    }
+
+
+
+
+/* footer start */
+footer {
+  background-color: #003b4d;
+  color: #fff;
+  padding: 60px 40px;
+  padding-bottom: 100px;
+  margin-top: 100px;
+}
+
+.footer-container {
+  max-width: 1300px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-section {
+  flex: 1 1 220px;
+}
+
+.footer-logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.footer-logo i {
+  font-size: 30px;
+  color: #00bcd4;
+}
+
+.footer-text {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #d1e7f0;
+  margin-bottom: 20px;
+}
+
+.footer-socials i {
+  border: 1px solid #00bcd4;
+  color: #00bcd4;
+  font-size: 18px;
+  padding: 10px;
+  border-radius: 50%;
+  margin-right: 10px;
+  transition: 0.3s;
+}
+
+.footer-socials i:hover {
+  background-color: #00bcd4;
+  color: #003b4d;
+}
+
+.footer-title {
+  font-size: 24px;
+  color: #00bcd4;
+  margin-bottom: 20px;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+.footer-contact i {
+  color: #00bcd4;
+  margin-right: 10px;
+  width: 20px;
+}
+
+.footer-contact p {
+  margin: 10px 0;
+  color: #d1e7f0;
+}
+
+.footer-links a {
+  display: block;
+  color: #d1e7f0;
+  margin: 8px 0;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  text-decoration: none;
+  color: #00bcd4;
+}
+
+.footer-links i {
+  margin-right: 8px;
+}
+
+.footer-newsletter input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.footer-newsletter button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  background-color:#0097a7;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-newsletter button:hover {
+  background-color:   #007c7d;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+}
+
+
+
+  </style>
+</head>
+<body>
+
+  <!-- ===== Navbar/Header ===== -->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+       <h1> KidKinder</h1>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active " href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html" style="color: #0097a7;">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="classes.html">Classes</a></li>
+          <li class="nav-item"><a class="nav-link" href="teachers.html">Teachers</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages.html">Pages</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+       <a href="#" class="btn btn-primary ms-3" id="openFormBtn">Join Class</a>
+      </div>
+    </div>
+  </nav>
+<!-- ===== Popup Form ===== -->
+  <div class="modal-overlay" id="admissionForm">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h2>Admission Form</h2>
+        <span class="close-btn" id="closeFormBtn">&times;</span>
+      </div>
+      <form>
+        <input type="text" class="form-control" placeholder="Full Name" required>
+        <input type="email" class="form-control" placeholder="Email Address" required>
+        <input type="tel" class="form-control" placeholder="Phone Number" required>
+        <input type="text" class="form-control" placeholder="Child's Age" required>
+        <select class="form-control" required>
+          <option value="">Select Class</option>
+          <option value="playgroup">Play Group</option>
+          <option value="nursery">Nursery</option>
+          <option value="kg">Kindergarten</option>
+        </select>
+        <textarea class="form-control" placeholder="Address" rows="3" required></textarea>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== Hero Section ===== -->
+  <div class="hero">
+    <h1>ABOUT US</h1>
+    <p class="about">Home / About Us</p>
+  </div>
+
+  <!-- ===== About Section ===== -->
+  <div class="about-section">
+    <!-- Left Image -->
+    <div class="about-left">
+      <img src="images/asset 1.jpeg" alt="Teacher with kids">
+    </div>
+
+    <!-- Right Text -->
+    <div class="about-right">
+      <div class="section-title">
+        <span>Learn About Us</span>
+        <div class="line"></div>
+      </div>
+      <h2>Best School For Your Kids</h2>
+      <p>
+        Invidunt lorem justo sanctus clita. Erat lorem labore ea, justo dolor lorem ipsum ut sed eos, ipsum et dolor kasd sit ea justo. Erat justo sed sed diam. Ea et erat ut sed diam sea ipsum est dolor
+      </p>
+
+      <!-- Small image and checklist -->
+      <div class="mini-image-text">
+        <img src="images/asset 2.jpeg" alt="Small kids writing">
+        <ul>
+          <li>Labore eos amet dolor amet diam</li>
+          <li>Etsea et sit dolor amet ipsum</li>
+          <li>Diam dolor diam elitripsum vero</li>
+        </ul>
+      </div>
+
+      <!-- Button -->
+      <a href="#" class="btn-learn">Learn More</a>
+    </div>
+  </div>
+
+
+
+
+
+  <!-- card s -->
+     <section class="features bg-white container-fluid" style="margin-top: 100px;">
+    <div class="container col-lg-9">
+      <div class="row g-4 ">
+        <!-- Card 1 -->
+        <div class="col-md-4">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-xmarks-lines"></i></div>
+            <div class="feature-content">
+              <h3>Play Ground</h3>
+              <p>Kasd labore kasd et dolor est rebum dolor ut, clita dolor vero lorem amet elitr vero...</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-4">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-drum"></i></div>
+            <div class="feature-content">
+              <h3>Music and Dance</h3>
+              <p>Kasd labore kasd et dolor est rebum dolor ut, clita dolor vero lorem amet elitr vero...</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-4">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-pencil"></i></div>
+            <div class="feature-content">
+              <h3>Arts and Crafts</h3>
+              <p>Kasd labore kasd et dolor est rebum dolor ut, clita dolor vero lorem amet elitr vero...</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-4">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-bus"></i></div>
+            <div class="feature-content">
+              <h3>Safe Transportation</h3>
+              <p>Kasd labore kasd et dolor est rebum dolor ut, clita dolor vero lorem amet elitr vero...</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-md-4">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-apple-whole"></i></div>
+            <div class="feature-content">
+              <h3>Healthy Food</h3>
+              <p>Kasd labore kasd et dolor est rebum dolor ut, clita dolor vero lorem amet elitr vero...</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-md-4 ">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-school"></i></div>
+            <div class="feature-content">
+              <h3>Educational Tour</h3>
+              <p>Kasd labore kasd et dolor est rebum dolor ut, clita dolor vero lorem amet elitr vero...</p>
+            </div>
+          </div>
+        </div>
+    </div>
+  </section>
+
+ <footer>
+  <div class="footer-container">
+    <!-- Logo & Description -->
+    <div class="footer-section">
+      <div class="footer-logo">
+        <i class="fa-solid fa-baby"></i>
+        KidKinder
+      </div>
+      <p class="footer-text">
+        Labore dolor amet ipsum ea, erat sit ipsum duo eos. Volup amet ea dolor et magna dolor, elitr rebum duo est sed diam elitr. Stet elitr stet diam duo eos rebum ipsum diam ipsum elitr.
+      </p>
+      <div class="footer-socials">
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-linkedin-in"></i>
+        <i class="fab fa-instagram"></i>
+      </div>
+    </div>
+
+    <!-- Get in Touch -->
+    <div class="footer-section">
+      <div class="footer-title">Get In Touch</div>
+      <div class="footer-contact">
+        <p><i class="fas fa-map-marker-alt"></i> <strong>Address</strong><br>123 Street, New York, USA</p>
+        <p><i class="fas fa-envelope"></i> <strong>Email</strong><br>info@example.com</p>
+        <p><i class="fas fa-phone"></i> <strong>Phone</strong><br>+012 345 67890</p>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-section">
+      <div class="footer-title">Quick Links</div>
+      <div class="footer-links">
+        <a href="#"><i class="fas fa-angle-right"></i> Home</a>
+        <a href="#"><i class="fas fa-angle-right"></i> About Us</a>
+        <a href="#"><i class="fas fa-angle-right"></i> Our Classes</a>
+        <a href="#"><i class="fas fa-angle-right"></i> Our Teachers</a>
+        <a href="#"><i class="fas fa-angle-right"></i> Our Blog</a>
+        <a href="#"><i class="fas fa-angle-right"></i> Contact Us</a>
+      </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-section">
+      <div class="footer-title">Newsletter</div>
+      <div class="footer-newsletter">
+        <input type="text" placeholder="Your Name" />
+        <input type="email" placeholder="Your Email" />
+        <button>Submit Now</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+   <!-- JavaScript -->
+  <script>
+    const openBtn = document.getElementById("openFormBtn");
+    const closeBtn = document.getElementById("closeFormBtn");
+    const modal = document.getElementById("admissionForm");
+
+    // Open Form
+    openBtn.addEventListener("click", function(e) {
+      e.preventDefault();
+      modal.style.display = "flex";
+    });
+
+    // Close Form
+    closeBtn.addEventListener("click", function() {
+      modal.style.display = "none";
+    });
+
+    // Close on outside click
+    window.addEventListener("click", function(e) {
+      if (e.target === modal) {
+        modal.style.display = "none";
+      }
+    });
+  </script>
+
+
+
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

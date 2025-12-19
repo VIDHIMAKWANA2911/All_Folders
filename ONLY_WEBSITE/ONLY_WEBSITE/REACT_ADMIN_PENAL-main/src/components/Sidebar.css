@@ -1,0 +1,266 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    list-style: none;
+}
+body{
+    display: flex;
+}
+
+.sidebar.collapsed { width: 100px; }
+.sidebar.expanded { width: 260px; }
+
+.logo {
+  text-align: center;
+  margin-bottom: 30px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+.logo h2 {
+  font-size: 22px;
+  color: #d4a762;
+  transition: opacity 0.3s;
+}
+
+.sidebar.collapsed .logo h2 {
+  opacity: 0; /* Hide text when collapsed */
+}
+
+.toggle-icon {
+  font-size: 16px;
+  color: #d4a762;
+}
+
+/* Menu Styling */
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-grow: 1;
+}
+
+.menu li {
+  margin: 10px 0;
+}
+
+.menu li a {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  color: #333;
+  border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.menu li a i {
+  margin-right: 10px;
+  font-size: 18px;
+
+  color: #d4a762;
+}
+
+.menu li a span {
+  transition: opacity 0.3s;
+}
+
+.sidebar.collapsed .menu li a span {
+  opacity: 0; /* Hide text in collapsed mode */
+}
+
+/* Active / hover */
+.menu li.active a,
+.menu li a:hover {
+  background-color:#333;
+  color: #fff;
+}
+
+.menu li.logout a {
+  margin-top: auto;
+  background-color: #ff6b6b;
+  color: #fff;
+}
+
+.menu li.logout a:hover {
+  background-color: #ff4c4c;
+}
+
+
+.logo {
+  text-align: center;
+  margin-bottom: 40px; /* More space below logo */
+}
+
+.logo h2 {
+  font-size: 24px;
+  color: #d4a762;
+  transition: opacity 0.3s;
+}
+
+.sidebar.collapsed .logo h2 {
+  opacity: 0; 
+}
+
+/* Menu Styling */
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-grow: 1;
+}
+
+.menu li {
+  margin: 16px 0; /* Increased gap between menu items */
+}
+
+.menu li a {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  padding: 14px 20px; /* Bigger clickable area */
+  color: #333;
+  border-radius: 10px;
+  transition: background 0.2s, color 0.2s;
+  font-size: 16px; /* Slightly bigger text */
+}
+
+.menu li a i {
+  margin-right: 14px;
+  font-size: 18px; /* Bigger icons */
+  color: #d4a762;
+}
+
+.menu li a span {
+  transition: opacity 0.3s;
+}
+
+.sidebar.collapsed .menu li a span {
+  opacity: 0; 
+}
+
+/* Active / hover */
+.menu li.active a,
+.menu li a:hover {
+  background-color: #d4a762;
+  color: #fff;
+}
+
+.menu li.logout a {
+  margin-top: auto;
+  background-color: #ff6b6b;
+  color: #fff;
+}
+
+.menu li.logout a:hover {
+  background-color: #ff4c4c;
+}
+
+
+.sidebar {
+  width: 900px; /* Default collapsed */
+  min-height: 100vh;
+  background-color: #fdf6e3;
+  box-shadow: 2px 0 6px rgba(0,0,0,0.1);
+  padding-top: 30px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  transition: width 0.3s;
+}
+
+.sidebar.expanded {
+  width: 280px; /* Expanded width */
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.logo h2 {
+  font-size: 24px;
+  color: #d4a762;
+  transition: opacity 0.3s;
+}
+
+.sidebar.collapsed .logo h2 {
+  opacity: 0; 
+}
+
+/* Menu Styling */
+.menu {
+  list-style: none;
+  padding:15px;
+  margin: 0;
+}
+
+.menu li {
+  margin: 16px 0;
+}
+
+.menu li a {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  padding: 14px 20px;
+  color: #333;
+  border-radius: 10px;
+  transition: background 0.3s, color 0.3s;
+  font-size: 16px;
+}
+
+.menu li a i {
+  margin-right: 14px;
+  font-size: 18px;
+  color: #d4a762;
+  min-width: 0px; /* Keep space for icon even in collapsed */
+  transition: color 0.3s;
+}
+
+.menu li a span {
+  transition: opacity 0.3s, color 0.3s;
+}
+
+.sidebar.collapsed .menu li a span {
+  opacity: 0; /* Hide text in collapsed state */
+}
+
+/* Hover & Active States */
+.menu li a:hover {
+  background-color: #d4a762; /* Golden background */
+  color: #fff; /* Text color white */
+}
+
+.menu li a:hover i {
+  color: #fff; /* Icon color changes on hover */
+}
+
+.menu li.active a {
+  background-color: #d4a762;
+  color: #fff;
+}
+
+.menu li.active a i {
+  color: #fff;
+}
+
+/* Logout button */
+.menu li.logout a {
+  margin-top: auto;
+  background-color: #ff6b6b;
+  color: #fff;
+}
+
+.menu li.logout a:hover {
+  background-color: #ff4c4c;
+}

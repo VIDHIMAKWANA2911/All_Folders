@@ -1,0 +1,31 @@
+/* .dashboard-container {
+    display: flex;
+    overflow: hidden;
+    width: 100vw;
+} */
+.app-container {
+    display: flex;
+}
+
+.main-content {
+    transition: margin 0.3s;
+    overflow-y: auto;
+    height: 100vh;
+}
+
+.sidebar:hover~.main-content {
+    /* margin-left:500px ; */
+}
+.main-content::-webkit-scrollbar {
+    display: none;
+}
+/* .main {
+    flex: 1;
+    background-color: #f9f9f9;
+    height: 100vh;
+    overflow-y: auto;
+} */
+.dashboard-layout {
+    display: flex;
+}
+

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="main">
+
+
+        <input type="text" id="Calculator" readonly>
+        <div class="btn_cal">
+            <button class="btn">C</button>
+            <button class="btn" onclick="live_Display = live_Display + '1';
+            document.querySelector('#Calculator').value = live_Display;">1</button>
+            <br>
+            <button class="btn" onclick="live_Display = live_Display + '2';
+            document.querySelector('#Calculator').value = live_Display;">2</button>
+            <br>
+            <button class="btn" onclick="live_Display = live_Display + '+';
+            document.querySelector('#Calculator').value = live_Display;">+</button>
+            <br>
+            <button class="btn" onclick="live_Display = live_Display + '3';
+            document.querySelector('#Calculator').value = live_Display;">3</button>
+            <br>
+            <button class="btn" onclick="live_Display = live_Display + '4';
+            document.querySelector('#Calculator').value = live_Display;">4</button>
+            <br>
+            <button class="btn" onclick="live_Display = live_Display+'-';
+            document.querySelector('#Calculator').value=live_Display;">-</button>
+            <br>
+            <button class="btn" onclick="live_Display = live_Display + '5';
+            document.querySelector('#Calculator').value = live_Display;">5</button>
+            <br>
+            <button class="btn" onclick="live_Display = live_Display + '6';
+            document.querySelector('#Calculator').value = live_Display;">6</button>
+            <br>
+            <button class="btn" onclick="live_Display = live_Display + '*';
+            document.querySelector('Calculator').value=live_Display;">*</button>
+            <br>
+            <button class="btn" onclick="live_Display = live_Display + '7';
+            document.querySelector('#Calculator').value = live_Display;">7</button>
+            <br>
+            <button class="btn" onclick="live_Display = live_Display + '8';
+            document.querySelector('#Calculator').value = live_Display;">8</button>
+            <br>
+            <button class="btn" onclick="live_Display = live_Display + '/';
+            document.querySelector('#Calculator').value = live_Display;">/</button>
+            <br>
+            <button class="btn">=</button>
+            <br>
+            <button class="btn" onclick="live_Display = live_Display + '9';
+            document.querySelector('#Calculator').value = live_Display;">9</button>
+            <br>
+            <button class="btn" onclick="live_Display = live_Display + '0';
+            document.querySelector('#Calculator').value = live_Display;">0</button>
+            <br>
+            <button class="btn" onclick="live_Display = live_Display + '.'
+            document.querySelector('#Calculator').value = live_Display">.</button>
+
+        </div>
+    </div>
+    <script>
+
+        let live_Display = '';
+        document.querySelector("#Calculator").value = live_Display;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

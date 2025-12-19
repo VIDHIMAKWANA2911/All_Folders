@@ -1,0 +1,33 @@
+.footer {
+  margin: 20px auto;
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #797979;
+  padding: 10px 0px;
+}
+.footer ul{
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.footer ul li {
+  list-style: none;
+}
+
+/* media query */
+
+@media (max-width: 600px) {
+  .footer {
+    display: block;
+    text-align: center;
+  }
+  .footer ul li{
+    margin: 10px;
+  }
+  .footer ul{
+    margin-top: 10px;
+  }
+}
